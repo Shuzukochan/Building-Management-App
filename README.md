@@ -29,7 +29,7 @@
 - [Getting started](#getting-started)
 - [Firebase data structure](#firebase-data-structure)
 - [Project structure](#project-structure)
-- [Security notes](#security-notes)
+- [Production checklist](#production-checklist)
 - [License](#license)
 
 ## About
@@ -211,9 +211,9 @@ app/src/main/java/com/app/buildingmanagement/
 └── ui/theme/                              # Material 3 theme
 ```
 
-## Security notes
+## Production checklist
 
-This is a student / demo project. Before using it in production:
+Recommended hardening before a real deployment:
 
 - **Create PayOS payment links on a server.** The checksum key is currently built into the app (`BuildConfig.SIGNATURE`), so it can be extracted from the APK.
 - **Confirm payments with the PayOS webhook on the server**, instead of the app writing `PAID` after the redirect.
