@@ -220,11 +220,11 @@ Recommended hardening before a real deployment:
 - **Lock down Firebase Realtime Database rules** so each resident can only read and write their own room.
 - Release builds already use R8 minification and resource shrinking.
 
-## License
-
-Distributed under the [MIT License](LICENSE).
-
 ## Contact
 
 - Email: shuzukochan@gmail.com
 - Issues: [GitHub Issues](https://github.com/Shuzukochan/Building-Management-App/issues)
+
+## License
+
+Released under the [MIT License](LICENSE) · © 2024 Shuzukochan
